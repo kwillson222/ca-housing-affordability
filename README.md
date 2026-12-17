@@ -14,8 +14,7 @@ Data sourced from the Quarterly Census of Employment and Wages (QCEW) 2023-2025,
 ## Data sources (with links)
 
 [California Open Data - Quarterly Census of Employment and Wages 2023-2025](https://publish.data.ca.gov/api/3/action/datastore_search?resource_id=119eef38-3b59-499f-8f7c-9bea4768469d)
-
-  [(CSV Download)](https://data.ca.gov/@california-employment-development-department/quarterly-census-of-employment-and-wages/r/119eef38-3b59-499f-8f7c-9bea4768469d)
+[(CSV Download)](https://data.ca.gov/@california-employment-development-department/quarterly-census-of-employment-and-wages/r/119eef38-3b59-499f-8f7c-9bea4768469d)
   
 [California Association of Realtors - Median Prices of Single-Family Homes](https://carorg.sharepoint.com/:x:/s/CAR-RE-PublicProducts/EQr6lTtx5_hCmRawI-XHBkoBt0otrc47S8XAem4f8UAMrw?e=thXabK)
 
