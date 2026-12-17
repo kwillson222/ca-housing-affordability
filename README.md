@@ -1,4 +1,4 @@
-# Employee Wages in California
+# Regional Differences in California Housing Affordability 
 
 ## Overview
 As a Californian who hopes to own a home someday, I wanted to know where in the state buying one is most within reach. To that end, this project explores single-family home prices compared with wages across eight regions in California. Using 2023-2025 wage data from the Quarterly Census of Employment and Wages (QCEW), population data from the U.S. Census Bureau, and housing price data from the California Association of Realtors (CAR), a price-to-wage ratio was calculated for each region, providing a means to compare the approximate number of years it takes to own a home.
