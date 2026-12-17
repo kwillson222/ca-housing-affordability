@@ -8,9 +8,6 @@ It takes the typical Californian approximately 10 years or more to own a home, a
 
 The average yearly wage increase among all regions is largely consistent at $2,000-$3,000 per year, except for the S.F. Bay Area, which shows an increase of around $11,000. The average yearly house price shows a split between the most affordable regions and the least: the four most affordable regions show a yearly change between $6,500 and $13,700, and this range rises sharply for the four least affordable regions to between $43,000 and $61,000.
 
-Data sourced from the Quarterly Census of Employment and Wages (QCEW) 2023-2025, [available for download on California Open Data.](https://data.ca.gov/@california-employment-development-department/quarterly-census-of-employment-and-wages/r/119eef38-3b59-499f-8f7c-9bea4768469d)
-
-
 ## Data sources (with links)
 
 [California Open Data - Quarterly Census of Employment and Wages 2023-2025](https://publish.data.ca.gov/api/3/action/datastore_search?resource_id=119eef38-3b59-499f-8f7c-9bea4768469d)<br>
